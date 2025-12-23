@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "scs_svv_dc",
+      "code": 0,
+      "name": "Сервис АРМ К",
+      "ei_plugin": {
+        "code": 1,
+        "settings": "tcp://10.48.11.113:5561"
+      }
+    },
+    {
+      "id": "scs_svv_c",
+      "code": 1,
+      "name": "Сервис РПМ РО",
+      "ei_plugin": {
+        "code": 1,
+        "settings": "tcp://10.58.200.111:5561"
+      }
+    },
+    {
+      "id": "scs_svv_md",
+      "code": 2,
+      "name": "Сервис РПМ МВ",
+      "ei_plugin": {
+        "code": 1,
+        "settings": "tcp://10.48.11.22:5561"
+      }
+    },
+    {
+      "id": "scs_svv_remote",
+      "code": 3,
+      "name": "Сервис ВАРМ",
+      "ei_plugin": {
+        "code": 1,
+        "settings": "cpp://10.58.200.114:551161"
+      }
+    }
+  ]
+}

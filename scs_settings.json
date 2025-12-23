@@ -1,0 +1,21 @@
+{
+	"ei": {
+		"plugin_path": "/opt/csm_soft/plugins/.ei/"
+	},
+	"service": {
+		"configs_archive_path": "/opt/csm_soft/io/out/scs/configs_archive",
+		"status_publisher": {
+			"plugin_code": 1,
+			"plugin_settings": "(\"zmq_sockets\":\"[{\\\"zmq_address\\\":\\\"ipc:///opt/csm_soft/io/out/feeds/system_status\\\",\\\"zmq_socket_type\\\":\\\ZMQ_PUB\\\"}]\"
+		}
+    },
+    "settings": "",
+    "system": {
+		"map": "/opt/csm_soft/config/scs/srv/system_map.json",
+		"node": "scs_svv_das",
+		"node_id": 1000,
+		"node_path": "/opt/csm_soft/config/sec/srv/system_nodes.json",
+		"resources": "/opt/csm_soft/config/sec/srv/system_resources.json",
+		"structure": "/opt/csm_soft/config/scs/srv/system_structure.json"
+	}
+}

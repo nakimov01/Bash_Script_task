@@ -1,0 +1,36 @@
+{
+  "ei": {
+    "plugins_path": "/opt/csm_soft/plugins/_ei/"
+  },
+  "interface": {
+    "configurator": {
+      "nodes": "/opt/csm_soft/config/scs/srv/system_nodes.json",
+      "structure": "/opt/csm_soft/config/scs/srv/system_structure.json",
+      "map": "/opt/csm_soft/config/scs/srv/system_map.json"
+    },
+    "scs_manager": {
+      "plugin_code": 1,
+      "plugin_settings_offilne_ans": "tcp://127.0.0.131:5564",
+      "plugin_settings_offilne_req": "tcp://127.0.0.131:5563",
+      "plugin_settings_ans": "tcp://10.28.12.11:5564",
+      "plugin_settings_ansNoRecv": 0,
+      "plugin_settings_req": "tcp://10.28.16.15:5563",
+      "plugin_settings_reqNoRecv": 0,
+      "nodes": [
+        {
+          "id": "scs_svv_dc",
+          "settings_ans": "tcp://10.228.812.133:5564",
+          "settings_req": "tcp://10.228.112.143:5563"
+        },
+]
+    },
+    "updater": {
+      "plugin_code": 1,
+      "plugin_settings": "\"zmq_sockets\":\"[{\\\"zmq_address:\\\":\\\"ipc:///opt/csm_soft/io/out/feeds/system_status\\\".\\\".zmq_socket_type\\\".\\\".zmq_socket_type\\\":\\\"ZMQ_SUB\\\".\\\"zmq_ctrl_no_recv\\\":3000}]\"}"
+    }
+  },
+  "system": {
+    "node": "scs_svv_dc",
+	"code": 1
+  }
+}
